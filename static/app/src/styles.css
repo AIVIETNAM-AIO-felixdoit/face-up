@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@theme inline {
+  --font-head: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-ink: var(--ink); --color-soft: var(--soft); --color-line: var(--line); --color-page: var(--page); --color-sheet: var(--sheet); --color-face: var(--face);
+  --color-cobalt: var(--cobalt); --color-good: var(--good); --color-goodbg: var(--goodbg); --color-mark: var(--mark); --color-bad: var(--bad);
+  --color-product: #2447d8; --color-engineering: #d93f24; --color-qa: #f2b705; --color-design: #b03a9e; --color-ai: #14171f;
+}
+:root { --ink: #14171f; --soft: #535a6b; --line: #d9dce3; --page: #ffffff; --sheet: #f3f4f7; --face: #ffffff; --cobalt: #2447d8; --good: #14704a; --goodbg: #dff3e8; --mark: #ffe58a; --bad: #b3261e; }
+html[data-color-mode='dark'] { --ink: #e8eaf0; --soft: #a3aabb; --line: #3a3f4b; --page: #1f1f21; --sheet: #2a2c31; --face: #32353c; --cobalt: #8ea6ff; --good: #7fd6ab; --goodbg: #1c3a2c; --mark: #6b5710; --bad: #ff9b90; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.5 ui-sans-serif, 'Atlassian Sans', 'Segoe UI', system-ui, sans-serif; }
+button { cursor: pointer; } button:disabled { cursor: not-allowed; opacity: .5; }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+.card3d { transform-style: preserve-3d; } .side { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.lines { background-image: repeating-linear-gradient(0deg, transparent 0 15px, rgb(255 255 255 / .2) 15px 17px); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

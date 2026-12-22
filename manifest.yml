@@ -1,0 +1,168 @@
+modules:
+  jira:issueContext:
+    - key: faceup-context
+      title: Face Up
+      label: Face Up
+      description: See whether everyone read this ticket the same way.
+      icon: resource:icons;faceup.svg
+      resource: app
+      resolver:
+        function: resolver
+  jira:issuePanel:
+    - key: faceup-panel
+      title: Face Up
+      icon: resource:icons;faceup.svg
+      resource: app
+      resolver:
+        function: resolver
+  jira:globalPage:
+    - key: faceup-home
+      title: Face Up
+      icon: resource:icons;faceup.svg
+      resource: app
+      resolver:
+        function: resolver
+  jira:workflowValidator:
+    - key: faceup-gate
+      name: Everyone read it the same way
+      description: Holds a work item until the team has compared how they read it and
+        settled every difference.
+      function: gate
+      projectTypes:
+        - company-managed
+        - team-managed
+  rovo:agent:
+    - key: faceup-reader
+      name: Face Up Reader
+      description: Finds the situations a ticket leaves open, then reads the ticket
+        the way a coding agent would.
+      icon: resource:icons;faceup.svg
+      prompt: resource:prompts;agent.txt
+      conversationStarters:
+        - What did we agree on this ticket?
+        - Find what this ticket leaves open
+      actions:
+        - get-ticket
+        - save-situations
+        - get-situations
+        - submit-ai-reading
+        - get-agreed-behavior
+  rovo:mcp:
+    - key: faceup-mcp
+      name: Face Up
+      tools:
+        - get-agreed-behavior
+        - get-situations
+        - submit-ai-reading
+  action:
+    - key: get-ticket
+      name: Read ticket
+      function: action-get-ticket
+      actionVerb: GET
+      description: Returns the full text of a Jira ticket, its comments and linked
+        tickets. Call this before looking for open situations.
+      inputs: &issueKey
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: Jira issue key, for example PAY-12
+    - key: save-situations
+      name: Save open situations
+      function: action-save-situations
+      actionVerb: CREATE
+      description: Saves the situations a ticket leaves open so the team can answer
+        them. Call once after get-ticket. If it returns errors, fix them and
+        call it again.
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: Jira issue key, for example PAY-12
+        situationsJson:
+          title: Situations as JSON
+          type: string
+          required: true
+          description: 'JSON array of 1 to 4 objects:
+            {"title","situation","quote","options":[2 to 4 strings]}. quote must
+            be copied word for word from the ticket.'
+    - key: get-situations
+      name: Get open situations
+      function: action-get-situations
+      actionVerb: GET
+      description: Returns the situations and possible answers for a ticket. Never
+        includes how other people answered.
+      inputs: *issueKey
+    - key: submit-ai-reading
+      name: Submit AI reading
+      function: action-submit-ai
+      actionVerb: CREATE
+      description: Records how you, the AI, would build each situation using only the
+        ticket text. Call after get-situations.
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: Jira issue key, for example PAY-12
+        answersJson:
+          title: Answers as JSON
+          type: string
+          required: true
+          description: 'JSON object that maps each situation id to the chosen option id,
+            for example {"s1":"b","s2":"a"}'
+    - key: get-agreed-behavior
+      name: Get agreed behavior
+      function: action-get-agreed
+      actionVerb: GET
+      description: Returns the behavior the team agreed for a ticket. Call this before
+        writing code for it. If nothing is agreed yet, stop and tell the user.
+      inputs: *issueKey
+  function:
+    - key: resolver
+      handler: index.resolver
+    - key: gate
+      handler: index.gate
+    - key: action-get-ticket
+      handler: index.getTicketAction
+    - key: action-save-situations
+      handler: index.saveSituationsAction
+    - key: action-get-situations
+      handler: index.getSituationsAction
+    - key: action-submit-ai
+      handler: index.submitAiAction
+    - key: action-get-agreed
+      handler: index.getAgreedAction
+resources:
+  - key: app
+    path: static/app/dist
+  - key: icons
+    path: static/icons
+  - key: prompts
+    path: prompts
+permissions:
+  scopes:
+    - storage:app
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - manage:jira-project
+    - manage:jira-configuration
+  content:
+    styles:
+      - unsafe-inline
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 512
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/7ba67f8a-7e4d-408e-9fdf-fc188ccaa32c
+  rovo:
+    tag: faceup
+    description: Checks that everyone, including the AI, read a Jira ticket the same
+      way before it is built.
+    keywords:
+      - requirements
+      - alignment
+      - tickets
