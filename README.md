@@ -118,7 +118,7 @@ Rovo's early questions were too vague to disagree about. The prompt now demands 
 ## Limits
 
 - Tested on one demo site, by one person playing the human reader. The live card turn is built on Forge Realtime, with a six-second refresh behind it, but it has not been tried with several people at once.
-- The MCP server is live and asks for sign-in, but its tools have not been called from an outside client yet. They are the same actions the Rovo agent uses.
+- The MCP server was tested with a small script as the outside client: it signed in with read access, listed the three tools and got the agreed rules for the demo ticket. It has not been used inside a coding agent such as an editor yet.
 - The hold is added to transitions into the In Progress category. Projects that share a workflow share the hold, and the settings page says so before you turn it on.
 - Rovo can miss a gap. Face Up helps a team find differences and does not prove there are none left.
 - Ticket text goes to Rovo and stays inside Atlassian. The app calls no outside service.
