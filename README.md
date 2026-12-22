@@ -1,43 +1,56 @@
-![Face Up](docs/banner.jpg)
+<p align="center">
+  <img src="docs/banner.jpg" alt="Painted illustration: four hands hold up four cards, each showing a different door. Title: Face Up. One ticket. Four readings." width="100%">
+</p>
 
 # Face Up
 
 **Face Up shows a software team where they read the same Jira ticket differently, before anyone writes code.**
 
-![Atlassian Forge](https://img.shields.io/badge/Atlassian-Forge-2447d8)
-![Rovo agent](https://img.shields.io/badge/Rovo-agent%20and%205%20actions-14171f)
-![Atlassian MCP](https://img.shields.io/badge/Atlassian-MCP%20tools-d93f24)
-![Codegeist 2026](https://img.shields.io/badge/Codegeist-2026-f2b705)
+[![Install in Jira](https://img.shields.io/badge/install-in%20Jira-2447d8?logo=jira&logoColor=white)](https://aivietnam-aio-felixdoit.github.io/face-up/)
+[![Demo video](https://img.shields.io/badge/demo-video-d93f24?logo=youtube&logoColor=white)](https://youtu.be/itOrc5GXYfE)
+[![Atlassian Forge](https://img.shields.io/badge/Atlassian-Forge-14171f?logo=atlassian&logoColor=white)](https://developer.atlassian.com/platform/forge/)
+[![Codegeist 2026](https://img.shields.io/badge/Codegeist-2026-f2b705)](https://codegeist2026.devpost.com)
 
-- **[Install Face Up in Jira](https://developer.atlassian.com/console/install/7ba67f8a-7e4d-408e-9fdf-fc188ccaa32c?signature=AYABeIAvoendZX7OrdQyVsqJfrQAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBI0k24574Kp3jqScH%2FGtqjwAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDKmDKCmrCArlsF71OgIBEIA7F3wzTVwCuLYfVssWzLft9uAAk5ToyURE6QtOREPpAV676oSHWSvPJ4msmHnSHibNNCR%2BISjomPs4AngAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEpvjj%2BR6w3Ul7lKHJxmCcrAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM4EBz%2BF5Ne27S1gsGAgEQgDvPoTqdEk1j1jc56ozQ%2BliDk5NvmE%2BIcAQkda3p8uNSCC6eDljSneJuY0KtsvjBfoGtOOzAV%2Fsx7Ih82wAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAd3%2BDC%2Fmx%2B%2BDffhl6AbYAYQAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxVw3HODjwJ12gt6QgCARCAO4lKdd5IfE41MQoI%2BDSlb%2BRfAYhDAomPaX5SnMzYDTvbwcL0OKO8fR8UaJon7fDA6J%2BfwY1m86%2FF5sngAgAAAAAMAAAQAAAAAAAAAAAAAAAAAPy9mri2vFMEEo3uCmmFWOP%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLYbi00IZG5Kq5vzkm7xx4Mnc5pXilddhryaptRSG9Mk3qquu3bxLqCdmRjx%2F8hq6T6DZQi4PSPlTIjoZO8FQuMe9U%3D&product=jira)**: needs a Jira admin, free, no keys to set up
-- **[Demo video](https://youtu.be/itOrc5GXYfE)**: under three minutes, recorded in a real Jira site
+- **[Install Face Up in Jira](https://aivietnam-aio-felixdoit.github.io/face-up/)**: needs a Jira admin and Rovo, no keys to set up
+- **[Demo video](https://youtu.be/itOrc5GXYfE)** (2 min 45 s), recorded in a real Jira site
 - **[Devpost submission](https://devpost.com/software/face-up)**: write-up and gallery
-- **[Privacy](PRIVACY.md)**: what the app stores and where
-- Built during **[Codegeist 2026](https://codegeist2026.devpost.com)** (Devpost, December 2026). All the code is new.
+- Built from scratch during **[Codegeist 2026](https://codegeist2026.devpost.com)** (Devpost, October 27 to December 22, 2026)
+- Category: Apps for Software Teams
 
 ## The problem
 
-A ticket says "Customers can cancel anytime." Product, engineering and QA all read it, and all three say it is clear. Then a customer who paid $120 for a year cancels after six months, and it turns out product meant "keep access, no refund", QA expected a credit, and engineering built "access ends now".
+“Customers can cancel anytime.” A customer pays $120 for a year and cancels after six months. Product meant that they keep access and get no refund. QA expected a $60 credit. Engineering built it so that access ends today and the money is gone.
 
-Nobody asked, because nobody knew there was a question. Refinement meetings miss this because the first person to speak sets the answer for everyone else. A coding agent makes it worse: it reads the same vague sentence, picks one meaning, and starts building without telling you it had a choice.
+All three had read the ticket, and all three had called it clear. Nobody asked, because nobody knew there was a question. A refinement meeting often misses this too, since the first person to speak sets the answer for everyone else.
 
-Tools that lint tickets look at the text. The gap is in the people reading it.
+A coding agent reads the same sentence, picks one meaning and starts building. It does not mention that it had a choice.
+
+Face Up asks everyone the question before the code exists, and keeps the answers hidden until all of them are in.
 
 ## What it does
 
-Open Face Up inside any Jira ticket. A Rovo agent reads the ticket and finds two to four situations it leaves open, each one a concrete moment with real numbers and a quote of the sentence that sounded clear. Everyone who will build or check the ticket answers on their own, and so does the AI. When the team is ready, all the cards turn over at once.
+You open Face Up inside a Jira ticket. A Rovo agent reads the ticket and finds two to four situations it leaves open. Each one is a single moment with real numbers and a quote of the sentence that sounded clear.
 
-![Four readers, four different products](docs/reveal.png)
+| Jira holds the ticket | The cards turn over | The rule goes into the ticket |
+| --- | --- | --- |
+| ![Jira message: We couldn't move your work item. Nobody has checked whether the team reads this ticket the same way.](docs/step-1-hold.png) | ![Four cards with four different answers from AI, Product, QA and Engineering](docs/step-2-reveal.png) | ![Ticket description with a green Agreed reading panel under the acceptance criteria](docs/step-3-rule.png) |
 
-If everyone gave the same answer, that situation is settled and there is nothing to discuss. If not, the team picks one and writes a line about why. Then:
+1. Somebody drags the ticket to In Progress. Jira refuses and says why.
+2. Rovo finds the situations and shows them for confirmation before anything is saved.
+3. Everyone who will build or check the ticket answers alone, and so does the AI. The cards stay face down.
+4. All the cards turn over at once. A situation that everyone read the same way is settled on the spot.
+5. Where the answers differ, the team picks one and writes a line about why.
+6. The rule is written into the ticket, and the ticket can move.
+7. The same AI reads the ticket again, to see whether the words are clear now.
 
-- the rule is written into the ticket description, next to the acceptance criteria
-- the ticket is allowed to move to In Progress, which Jira refused until now
-- you can ask the same AI to read the ticket again and see whether it now gives the team's answer
-- any coding agent can ask for the agreed rules over Atlassian MCP
-- if somebody edits the ticket later, the agreement stops counting and the hold comes back
+Other details:
 
-On our sample ticket, in one real run, Rovo gave the team's answer on 1 of 3 situations before the rules were written down, and on 3 of 3 after. That is one run on one ticket, not a benchmark.
+- Until the reveal, the browser is only told who has answered, never what they said.
+- If somebody edits the ticket later, the agreement stops counting and the hold comes back.
+- Outside coding agents can ask for the agreed rules over Atlassian MCP.
+- If Face Up itself fails, the ticket goes through. A bug in this app should not freeze somebody's board.
+
+In one real run on the sample ticket, Rovo gave the team's answer on 1 of 3 situations before the rules were written down, and on 3 of 3 after. That is one run on one ticket, not a benchmark.
 
 ## How it works
 
@@ -62,69 +75,98 @@ flowchart LR
 | `rovo:mcp` | Opens three of those actions to outside agents through the Atlassian MCP server |
 | Forge KVS and Realtime | Keeps the answers, and turns the cards for everyone who has the ticket open |
 
-The rules live in [`src/lib/logic.ts`](src/lib/logic.ts), which has no Forge code in it, so it can be tested on its own. The resolver, the validator and the actions are in [`src/index.ts`](src/index.ts), the workflow edit is in [`src/lib/gate.ts`](src/lib/gate.ts), and the agent's instructions are in [`prompts/agent.txt`](prompts/agent.txt).
+The code is small enough to read in one sitting:
 
-Three choices are worth knowing about. Answers stay on the server until the reveal: the browser is only told who has answered. The agent must quote the ticket word for word, and the app rejects a situation whose quote is not really there. And if Face Up itself fails, the validator lets the ticket through, because a bug in this app should not freeze somebody's board.
+- [`src/lib/logic.ts`](src/lib/logic.ts): checks what the agent sends, groups the answers and decides when the hold opens. It has no Forge code in it, so it can be tested on its own
+- [`src/index.ts`](src/index.ts): the resolver, the validator and the five agent actions
+- [`src/lib/gate.ts`](src/lib/gate.ts): adds the hold to the Jira workflow
+- [`prompts/agent.txt`](prompts/agent.txt): the agent's instructions
+- [`static/app/src/Board.tsx`](static/app/src/Board.tsx): the card table
+
+The agent has to quote the ticket word for word. The app looks for that quote in the ticket and sends the situation back if it is not there.
 
 ## Try it in five minutes
 
 You need a Jira site with Rovo turned on, and a Jira admin account.
 
-1. Install the app from the link at the top and open **Apps > Face Up**.
+1. [Install the app](https://aivietnam-aio-felixdoit.github.io/face-up/) and open **Apps > Face Up** in Jira.
 2. Choose **Set up the demo**. This creates a separate project called Face Up demo, with one ticket and the hold switched on. Your other projects are not touched.
-3. Open the ticket and move it to In Progress. Jira refuses and says why.
-4. Open **Face Up** in the right-hand column of the ticket (under Apps) and choose **Read it yourself**. Pick Engineering, answer, and put your card face down.
-5. Turn the cards over, settle what differs, then move the ticket again. This time it goes.
-6. Choose **Ask the AI again**. Rovo opens and asks you to confirm before it saves its answers.
+3. Open the ticket and move it to In Progress. Jira refuses.
+4. In the right-hand column of the ticket, under Apps, open **Face Up** and choose **Read it yourself**. Pick Engineering, answer, and put your card face down.
+5. Turn the cards over and settle what differs. Move the ticket again. This time it goes.
+6. Choose **Ask the AI again**. When Rovo shows its answers, choose **Confirm selected**.
 
-To run it on your own words, create any ticket, open Face Up and choose **Find what it leaves open**. Rovo asks for confirmation twice, once for the situations and once for its own answers.
+To use your own words, create any ticket, open Face Up on it and choose **Find what it leaves open**. Rovo asks for confirmation twice, once for the situations and once for its own answers.
 
-For MCP, an admin first turns the app's tools on in Atlassian Administration, under Apps, then the site, then Connected apps. The server address is `https://mcp.atlassian.com/forge/7ba67f8a-7e4d-408e-9fdf-fc188ccaa32c`.
+For MCP, an admin first turns on the app's tools in Atlassian Administration (Apps, then the site, then Connected apps, then Face Up). The server address is `https://mcp.atlassian.com/forge/7ba67f8a-7e4d-408e-9fdf-fc188ccaa32c`.
 
 ## What is real and what is a sample
 
 | Part | In the demo ticket | In your own ticket |
 | --- | --- | --- |
 | Situations and the first AI answers | Recorded from a real Rovo run, labelled as recorded | Live Rovo run |
-| Product and QA readers (Maya, Tom) | Invented, labelled "Sample reader" | Your teammates |
-| Hold on In Progress, ticket edits, second AI reading | Live | Live |
+| Product and QA readers (Maya, Tom) | Invented, labelled “Sample reader” | Your teammates |
+| Hold, ticket edits, second AI reading | Live | Live |
 
-The sample exists so one person can see a full table of cards without finding three colleagues.
+The sample is there so that one person can see a full table of cards without finding three colleagues.
 
 ## Run it from source
 
-You need Node.js 22 or later and the Forge CLI.
+You need Node.js 22 or later and the [Forge CLI](https://developer.atlassian.com/platform/forge/getting-started/).
 
 ```bash
+git clone https://github.com/AIVIETNAM-AIO-felixdoit/face-up.git
+cd face-up
 npm install
 npm --prefix static/app install
-npm test
 npm run build:ui
 forge register
 forge deploy
 forge install
 ```
 
-There are no environment variables and no keys. The AI runs on Rovo, so there is no LLM bill.
+There is no `.env` file and no API key. The AI runs on Rovo, so there is no separate LLM bill.
 
-`npm test` runs eight tests over the parts that decide things: checking what the agent sends, grouping answers, settling what everyone read the same way, writing the rules into the ticket without touching the rest of it, noticing later edits, and the message Jira shows when a ticket is held.
+## Checks
 
-## What went wrong on the way
+```bash
+npm test
+```
 
-The first version opened Rovo from inside the Face Up window. It worked in my script, which could click anything, and it was useless for a person: Rovo asks for confirmation in a side panel, and the window was covering the button. Now the window closes first and the ticket panel opens Rovo.
+All 8 tests pass. They cover invented quotes and malformed input from the agent, grouping the answers, settling what everyone read the same way, opening the hold only on a current agreement, writing the rules twice without duplicating them, and the sample ticket passing the same checks as a live one.
 
-After settling the first situation, its cards stayed on screen underneath the second. Three neighbouring elements shared one React key, so React lost track of which to remove.
+These were also checked by hand on a live Jira site:
 
-Rovo's early questions were too vague to disagree about. The prompt now demands one moment, real numbers, a closing question, and options that say what happens to both the access and the money. The checks in `parseSituations` send anything malformed back to the agent with a reason, so it can fix it.
+- moving an unread ticket is refused, and an agreed ticket goes through
+- editing an agreed ticket brings the hold back, with the message “This ticket changed after the team agreed on it”
+- an outside MCP client can sign in, list the three tools and get the agreed rules for the demo ticket
 
-## Limits
+## Bugs I fixed
 
-- Tested on one demo site, by one person playing the human reader. The live card turn is built on Forge Realtime, with a six-second refresh behind it, but it has not been tried with several people at once.
-- The MCP server was tested with a small script as the outside client: it signed in with read access, listed the three tools and got the agreed rules for the demo ticket. It has not been used inside a coding agent such as an editor yet.
-- The hold is added to transitions into the In Progress category. Projects that share a workflow share the hold, and the settings page says so before you turn it on.
-- Rovo can miss a gap. Face Up helps a team find differences and does not prove there are none left.
-- Ticket text goes to Rovo and stays inside Atlassian. The app calls no outside service.
+**The window covered the button.** The first version opened Rovo from inside the Face Up window. My script could click anything, so it passed. A person could not finish, because Rovo asks for confirmation in a side panel and the window was on top of it. Now the window closes first and the ticket panel opens Rovo.
 
-## Libraries
+**Old cards stayed on the table.** After the first situation was settled, its cards were still on screen under the second one. Three neighbouring elements shared one React key, so React lost track of which to remove.
 
-React, Vite, Tailwind CSS, Motion, and the Bricolage Grotesque typeface (SIL Open Font License), with the Forge packages from Atlassian.
+**The questions were too vague to disagree about.** The prompt now asks for one moment, real numbers, and options that say what happens to both the access and the money.
+
+## Limitations
+
+- **One person has tested it, on one demo site.** The live card turn uses Forge Realtime with a six-second refresh behind it, but it has not been tried with several people at once.
+- **Projects that share a workflow share the hold.** The settings page says so before you turn it on.
+- **Rovo can miss a gap.** Face Up helps a team find differences. It does not prove that none are left.
+- **MCP has only been called from a small test script**, not from a coding agent in an editor.
+- **Ticket text is read by Rovo.** The app calls no service outside Atlassian. [PRIVACY.md](PRIVACY.md) lists what it stores.
+
+## What's next
+
+1. Run it with a real team, with several people at the table at once.
+2. Connect a coding agent over MCP and check that it builds what was agreed.
+3. Remember which kinds of sentence keep splitting a team, and point them out in the next ticket.
+
+## Built with
+
+- [Atlassian Forge](https://developer.atlassian.com/platform/forge/), with Rovo, Realtime, Key-Value Store and MCP
+- [React](https://react.dev), [Vite](https://vite.dev), [Tailwind CSS](https://tailwindcss.com) and [Motion](https://motion.dev), MIT licence
+- [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) via Fontsource, SIL Open Font Licence
+
+This repository does not include a licence file yet.
