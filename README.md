@@ -9,7 +9,8 @@
 ![Atlassian MCP](https://img.shields.io/badge/Atlassian-MCP%20tools-d93f24)
 ![Codegeist 2026](https://img.shields.io/badge/Codegeist-2026-f2b705)
 
-<!-- LINKS -->
+- **[Install Face Up in Jira](https://developer.atlassian.com/console/install/7ba67f8a-7e4d-408e-9fdf-fc188ccaa32c?signature=AYABeIAvoendZX7OrdQyVsqJfrQAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBI0k24574Kp3jqScH%2FGtqjwAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDKmDKCmrCArlsF71OgIBEIA7F3wzTVwCuLYfVssWzLft9uAAk5ToyURE6QtOREPpAV676oSHWSvPJ4msmHnSHibNNCR%2BISjomPs4AngAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEpvjj%2BR6w3Ul7lKHJxmCcrAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM4EBz%2BF5Ne27S1gsGAgEQgDvPoTqdEk1j1jc56ozQ%2BliDk5NvmE%2BIcAQkda3p8uNSCC6eDljSneJuY0KtsvjBfoGtOOzAV%2Fsx7Ih82wAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAd3%2BDC%2Fmx%2B%2BDffhl6AbYAYQAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxVw3HODjwJ12gt6QgCARCAO4lKdd5IfE41MQoI%2BDSlb%2BRfAYhDAomPaX5SnMzYDTvbwcL0OKO8fR8UaJon7fDA6J%2BfwY1m86%2FF5sngAgAAAAAMAAAQAAAAAAAAAAAAAAAAAPy9mri2vFMEEo3uCmmFWOP%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLYbi00IZG5Kq5vzkm7xx4Mnc5pXilddhryaptRSG9Mk3qquu3bxLqCdmRjx%2F8hq6T6DZQi4PSPlTIjoZO8FQuMe9U%3D&product=jira)**: needs a Jira admin, free, no keys to set up
+- **[Privacy](PRIVACY.md)**: what the app stores and where
 - Built during **[Codegeist 2026](https://codegeist2026.devpost.com)** (Devpost, December 2026). All the code is new.
 
 ## The problem
@@ -67,7 +68,7 @@ Three choices are worth knowing about. Answers stay on the server until the reve
 
 You need a Jira site with Rovo turned on, and a Jira admin account.
 
-1. Install the app from the link above and open **Apps > Face Up**.
+1. Install the app from the link at the top and open **Apps > Face Up**.
 2. Choose **Set up the demo**. This creates a separate project called Face Up demo, with one ticket and the hold switched on. Your other projects are not touched.
 3. Open the ticket and move it to In Progress. Jira refuses and says why.
 4. Open **Face Up** in the right-hand column of the ticket (under Apps) and choose **Read it yourself**. Pick Engineering, answer, and put your card face down.
